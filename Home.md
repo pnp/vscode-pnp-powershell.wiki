@@ -8,7 +8,8 @@
 
 ## 🔍 What you may find on the wiki
 
-1. ...
+1. [Get started](https://github.com/pnp/vscode-pnp-powershell/wiki/1.-Get-started)
+2. [Technical reference & contributing guidance](https://github.com/pnp/vscode-pnp-powershell/wiki/2.-Technical-reference-&-contributing-guidance)
 
 ## 👍 Power of the community
 
