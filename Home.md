@@ -10,6 +10,7 @@
 
 1. [Get started](https://github.com/pnp/vscode-pnp-powershell/wiki/1.-Get-started)
 2. [Technical reference & contributing guidance](https://github.com/pnp/vscode-pnp-powershell/wiki/2.-Technical-reference-&-contributing-guidance)
+3. [Marketing](https://github.com/pnp/vscode-pnp-powershell/wiki/3.-Marketing)
 
 ## 👍 Power of the community
 
